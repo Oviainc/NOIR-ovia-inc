@@ -1,3 +1,7 @@
+> **Ovia Inc fork** — We maintain this fork of [Verlintas/NOIR](https://github.com/Verlintas/NOIR), a desktop Android privacy audit: it scans app permissions, reporting endpoints, and data flows over adb, and proposes reversible fixes. **Story:** cybersecurity is one of our standing fields, and an audit that shows where a phone quietly sends data — then offers fixes that can be rolled back — matches how we work: evidence first, reversible steps, no theatre. Upstream credit: Verlintas. License: MIT (see LICENSE). The upstream project is documented below.
+
+---
+
 ```
   ███╗   ██╗ ██████╗ ██╗██████╗
   ████╗  ██║██╔═══██╗██║██╔══██╗
